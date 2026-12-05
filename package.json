@@ -1,0 +1,13 @@
+{
+  "name": "vscode-mcp",
+  "displayName": "vscode-mcp",
+  "description": "Local MCP bridge over VS Code: multi-root workspaces, read selections, dry-run patches, read grep hits back, token ledger, diff preview",
+  "publisher": "local",
+  "version": "0.4.0",
+  "engines": { "vscode": "^1.90.0" },
+  "main": "./extension.js",
+  "activationEvents": ["*", "onStartupFinished"],
+  "extensionKind": ["workspace", "ui"],
+  "capabilities": { "untrustedWorkspaces": { "supported": true } },
+  "contributes": { "commands": [{ "command": "vscode-mcp.showInfo", "title": "vscode-mcp: 显示服务信息" }] }
+}

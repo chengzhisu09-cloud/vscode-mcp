@@ -1,0 +1,25 @@
+# 运行时产物（扩展自己写进工作区根，每次启动都变）
+.vscode-mcp.json
+.vscode-mcp.log
+.vscode-mcp-grep/
+.vscode-mcp-eng-log.jsonl
+.vscode-mcp-eng-log.done.jsonl
+.vscode-mcp-stats.jsonl
+.done
+
+# 打包产物：用 pack-vsix.ps1 自己打，不进仓库
+*.vsix
+
+# 一次性调试与测量产物（下划线前缀）
+_*.log
+_*.ps1
+_*.mjs
+_selftest*
+zz-*
+cost-*.json
+mcp-*-result.json
+
+# 例外：这些是正式工具，必须进仓库
+!_run-node.ps1
+
+node_modules/

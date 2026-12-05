@@ -1,0 +1,18 @@
+# 打包时排除的文件（vsce 用）
+test-mcp.mjs
+test-slim.mjs
+mcp-test-result.json
+mcp-slim-result.json
+scratch-mcp-test.txt
+# 并列 agent 的成本测量脚本（不属于扩展运行时）
+cost-model.mjs
+cost-*.json
+.vscode-mcp.json
+.vscode-mcp.log
+*.vsix
+# 临时调试产物（node --check / 测试脚本的重定向输出、探针脚本、打包与运行辅助脚本）
+_*
+launch-vscode.ps1
+pack-vsix.ps1
+_run-node.ps1
+_probe-roots.mjs
