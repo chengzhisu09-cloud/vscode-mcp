@@ -22,4 +22,7 @@ mcp-*-result.json
 # 例外：这些是正式工具，必须进仓库
 !_run-node.ps1
 
+*.bak-*
+*.bak
+
 node_modules/
